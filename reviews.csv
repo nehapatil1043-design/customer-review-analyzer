@@ -1,0 +1,41 @@
+review,true_sentiment,true_topic
+Food arrived 50 minutes late and completely cold.,negative,delivery
+"Delivery was super fast, got my order in 15 minutes!",positive,delivery
+The delivery guy was polite and the order arrived on time.,positive,delivery
+Order was delivered to the wrong address and nobody called me.,negative,delivery
+Packaging was tight and delivery took the usual 30 minutes.,neutral,delivery
+Rider could not find my place and the delivery got cancelled.,negative,delivery
+"Always on time, never had a late delivery from them.",positive,delivery
+"Delivery time was around 40 minutes, about what the app said.",neutral,delivery
+Waited over an hour and the tracking never updated.,negative,delivery
+"Quick delivery even during heavy rain, impressive.",positive,delivery
+Way too expensive for such a small portion.,negative,price
+"Great value for money, big portions at a low price.",positive,price
+The discount coupons make this very affordable.,positive,price
+"Prices are average, similar to other restaurants nearby.",neutral,price
+Hidden charges at checkout made the bill much higher.,negative,price
+"Cheap and filling meal, perfect for students.",positive,price
+I paid double what I paid last month for the same order.,negative,price
+"The combo offer is decent, nothing special on price.",neutral,price
+"Overpriced menu, I can get the same dish cheaper elsewhere.",negative,price
+"Best prices in town and the weekly deals are excellent.",positive,price
+"The pizza was fresh, hot and full of flavor.",positive,quality
+Food tasted stale and the vegetables were not fresh.,negative,quality
+"Found a hair in my soup, absolutely disgusting.",negative,quality
+The biryani was well cooked with perfect spices.,positive,quality
+"Taste was okay, nothing special but not bad either.",neutral,quality
+Burger was dry and the bun was hard.,negative,quality
+"Ingredients are clearly high quality, loved the dessert.",positive,quality
+"The dosa was average, similar to other places I have tried.",neutral,quality
+"Raw chicken in the curry, I felt sick afterwards.",negative,quality
+Fresh ingredients and amazing taste every single time.,positive,quality
+Customer support solved my refund issue in five minutes.,positive,service
+"Support never replied to my complaint, very rude staff.",negative,service
+The staff was friendly and took care of my special request.,positive,service
+I contacted support about a missing item and they replied the next day.,neutral,service
+They refused to refund me even though the order was wrong.,negative,service
+The waiter was attentive and very helpful with the menu.,positive,service
+The call centre transferred me three times without any solution.,negative,service
+Support asked for my order ID and processed the request.,neutral,service
+"Excellent service, the manager personally apologised and fixed it.",positive,service
+Nobody at the counter greeted us and we waited ages to be seen.,negative,service
